@@ -15,8 +15,8 @@ workflowSchedule:
 status-website:
   cname: status.wealthyplanet.com
   name: Abi status
-  logoUrl: /abi-mark.png
-  themeUrl: /abi-theme.css
+  logoUrl: https://status.wealthyplanet.com/abi-mark.png
+  themeUrl: https://status.wealthyplanet.com/abi-theme.css
   introTitle: "Abi system status"
   introMessage: "Live status of the Abi app. Incidents and maintenance are posted here."
   navbar:
