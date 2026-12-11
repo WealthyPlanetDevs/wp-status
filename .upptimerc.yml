@@ -6,8 +6,6 @@ sites:
     url: https://www.wealthyplanet.com
   - name: Abi API
     url: https://www.wealthyplanet.com/api/version
-  - name: wealthyplanet.com
-    url: https://wealthyplanet.com/api/version
 
 workflowSchedule:
   uptime: "*/5 * * * *"
