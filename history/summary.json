@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 235,
-    "timeDay": 256,
-    "timeWeek": 235,
-    "timeMonth": 235,
-    "timeYear": 235,
+    "time": 242,
+    "timeDay": 274,
+    "timeWeek": 242,
+    "timeMonth": 242,
+    "timeYear": 242,
     "dailyMinutesDown": {}
   },
   {
@@ -28,31 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 151,
-    "timeDay": 160,
-    "timeWeek": 151,
-    "timeMonth": 151,
-    "timeYear": 151,
+    "time": 153,
+    "timeDay": 163,
+    "timeWeek": 153,
+    "timeMonth": 153,
+    "timeYear": 153,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Notification test",
-    "url": "https://www.wealthyplanet.com/upptime-notification-test",
-    "icon": "https://icons.duckduckgo.com/ip3/www.wealthyplanet.com.ico",
-    "slug": "notification-test",
-    "status": "down",
-    "uptime": "56.97%",
-    "uptimeDay": "56.97%",
-    "uptimeWeek": "56.97%",
-    "uptimeMonth": "56.97%",
-    "uptimeYear": "56.97%",
-    "time": 201,
-    "timeDay": 201,
-    "timeWeek": 201,
-    "timeMonth": 201,
-    "timeYear": 201,
-    "dailyMinutesDown": {
-      "2026-12-15": 0
-    }
   }
 ]
