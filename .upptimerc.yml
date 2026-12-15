@@ -6,6 +6,10 @@ sites:
     url: https://www.wealthyplanet.com
   - name: Abi API
     url: https://www.wealthyplanet.com/api/version
+  - name: Notification test
+    url: https://www.wealthyplanet.com/upptime-notification-test
+    expectedStatusCodes:
+      - 418
 
 workflowSchedule:
   uptime: "*/5 * * * *"
